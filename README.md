@@ -8,13 +8,13 @@
   <img src="assets/neon-header.svg" width="100%" alt="Aryan Sahu - Aspiring DevOps Engineer"/>
 </p>
 
-<!-- DARK NEON BADGES -->
+<!-- CLICKABLE DARK NEON BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/DevOps-Enthusiast-00f0ff?style=for-the-badge&labelColor=050814"/>
-  <img src="https://img.shields.io/badge/Cloud-AWS-ff2a85?style=for-the-badge&logo=amazonaws&logoColor=ff2a85&labelColor=050814"/>
-  <img src="https://img.shields.io/badge/Kubernetes-Learning-9d4edd?style=for-the-badge&logo=kubernetes&logoColor=00f0ff&labelColor=050814"/>
-  <img src="https://img.shields.io/badge/GitOps-ArgoCD-00ff9f?style=for-the-badge&logo=argo&logoColor=00ff9f&labelColor=050814"/>
-  <img src="https://komarev.com/ghpvc/?username=sahuaryan254-wq&color=00f0ff&style=for-the-badge&label=VIEWS"/>
+  <a href="skills/devops.md"><img src="https://img.shields.io/badge/DevOps-Enthusiast-00f0ff?style=for-the-badge&labelColor=050814" alt="DevOps Enthusiast"/></a>
+  <a href="skills/aws.md"><img src="https://img.shields.io/badge/Cloud-AWS-ff2a85?style=for-the-badge&logo=amazonaws&logoColor=ff2a85&labelColor=050814" alt="Cloud AWS"/></a>
+  <a href="skills/kubernetes.md"><img src="https://img.shields.io/badge/Kubernetes-Learning-9d4edd?style=for-the-badge&logo=kubernetes&logoColor=00f0ff&labelColor=050814" alt="Kubernetes Learning"/></a>
+  <a href="skills/argocd.md"><img src="https://img.shields.io/badge/GitOps-ArgoCD-00ff9f?style=for-the-badge&logo=argo&logoColor=00ff9f&labelColor=050814" alt="GitOps ArgoCD"/></a>
+  <a href="https://github.com/sahuaryan254-wq"><img src="https://komarev.com/ghpvc/?username=sahuaryan254-wq&color=00f0ff&style=for-the-badge&label=VIEWS" alt="Profile Views"/></a>
 </p>
 
 <p align="center">
@@ -33,20 +33,35 @@
 
 ## 🛠️ Tech Stack
 
+<p align="center"><sub>💡 Click any skill icon or badge below to open its detail page</sub></p>
+
 <p align="center">
-  <b>⚡ DevOps & Cloud</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,jenkins,aws,ansible,nginx&theme=dark"/>
+  <b>⚡ DevOps &amp; Cloud</b><br/><br/>
+  <a href="skills/devops.md"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux"/></a>
+  <a href="skills/devops.md"><img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker"/></a>
+  <a href="skills/kubernetes.md"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" alt="Kubernetes"/></a>
+  <a href="skills/devops.md"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" alt="Jenkins"/></a>
+  <a href="skills/aws.md"><img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS"/></a>
+  <a href="skills/devops.md"><img src="https://skillicons.dev/icons?i=ansible&theme=dark" alt="Ansible"/></a>
+  <a href="skills/devops.md"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" alt="Nginx"/></a>
 </p>
 
 <p align="center">
-  <b>💻 Development & Tools</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,python,bash,vscode&theme=dark"/>
+  <b>💻 Development &amp; Tools</b><br/><br/>
+  <a href="skills/dev-tools.md"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git"/></a>
+  <a href="skills/dev-tools.md"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"/></a>
+  <a href="skills/dev-tools.md"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/></a>
+  <a href="skills/dev-tools.md"><img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash"/></a>
+  <a href="skills/dev-tools.md"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code"/></a>
 </p>
 
 <p align="center">
   <b>🔭 Currently Exploring</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark"/><br/><br/>
-  <img src="https://img.shields.io/badge/Argo_CD-00f0ff?style=for-the-badge&logo=argo&logoColor=00f0ff&labelColor=050814"/>
+  <a href="skills/observability.md"><img src="https://skillicons.dev/icons?i=prometheus&theme=dark" alt="Prometheus"/></a>
+  <a href="skills/observability.md"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" alt="Grafana"/></a>
+  <br/><br/>
+  <a href="skills/argocd.md"><img src="https://img.shields.io/badge/Argo_CD-00f0ff?style=for-the-badge&logo=argo&logoColor=00f0ff&labelColor=050814" alt="Argo CD"/></a>
+  <a href="skills/observability.md"><img src="https://img.shields.io/badge/Observability-Prometheus_%26_Grafana-ff2a85?style=for-the-badge&labelColor=050814" alt="Observability"/></a>
 </p>
 
 <p align="center">
@@ -78,13 +93,17 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sahuaryan254-wq&background=050814&border=00f0ff&stroke=1e293b&ring=00f0ff&fire=ff2a85&currStreakNum=00f0ff&sideNums=e2e8f0&currStreakLabel=ff2a85&sideLabels=94a3b8&dates=64748b"/>
+  <a href="https://github.com/sahuaryan254-wq">
+    <img src="https://streak-stats.demolab.com?user=sahuaryan254-wq&background=050814&border=00f0ff&stroke=1e293b&ring=00f0ff&fire=ff2a85&currStreakNum=00f0ff&sideNums=e2e8f0&currStreakLabel=ff2a85&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak Stats"/>
+  </a>
 </p>
 
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/00f0ff/sahuaryan254-wq" width="100%" alt="Aryan Sahu Neon GitHub Contribution Chart"/>
+  <a href="https://github.com/sahuaryan254-wq">
+    <img src="https://ghchart.rshah.org/00f0ff/sahuaryan254-wq" width="100%" alt="Aryan Sahu Neon GitHub Contribution Chart"/>
+  </a>
 </p>
 
 <p align="center">
@@ -95,7 +114,7 @@
 
 <p align="center">
   <a href="https://github.com/sahuaryan254-wq">
-    <img src="https://img.shields.io/badge/GitHub-00f0ff?style=for-the-badge&logo=github&logoColor=00f0ff&labelColor=050814"/>
+    <img src="https://img.shields.io/badge/GitHub-00f0ff?style=for-the-badge&logo=github&logoColor=00f0ff&labelColor=050814" alt="GitHub Profile"/>
   </a>
 </p>
 
