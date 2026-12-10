@@ -1,11 +1,11 @@
-<!-- PROFILE BANNER -->
+<!-- HERO BANNER -->
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Aryan Sahu DevOps Banner"/>
+  <img src="assets/banner.png" width="100%" alt="Aryan Sahu DevOps Hero Banner"/>
 </p>
 
 <!-- NEON CYBER HEADER -->
 <p align="center">
-  <img src="assets/neon-header.svg" width="100%" alt="Hey, I'm Aryan Sahu - DevOps Engineer"/>
+  <img src="assets/neon-header.svg" width="100%" alt="Aryan Sahu - Aspiring DevOps Engineer"/>
 </p>
 
 <!-- DARK NEON BADGES -->
@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/Cloud-AWS-ff2a85?style=for-the-badge&logo=amazonaws&logoColor=ff2a85&labelColor=050814"/>
   <img src="https://img.shields.io/badge/Kubernetes-Learning-9d4edd?style=for-the-badge&logo=kubernetes&logoColor=00f0ff&labelColor=050814"/>
   <img src="https://img.shields.io/badge/GitOps-ArgoCD-00ff9f?style=for-the-badge&logo=argo&logoColor=00ff9f&labelColor=050814"/>
+  <img src="https://komarev.com/ghpvc/?username=sahuaryan254-wq&color=00f0ff&style=for-the-badge&label=VIEWS"/>
 </p>
 
 <p align="center">
@@ -44,7 +45,8 @@
 
 <p align="center">
   <b>🔭 Currently Exploring</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=argocd,prometheus,grafana&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark"/><br/><br/>
+  <img src="https://img.shields.io/badge/Argo_CD-00f0ff?style=for-the-badge&logo=argo&logoColor=00f0ff&labelColor=050814"/>
 </p>
 
 <p align="center">
@@ -76,17 +78,13 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sahuaryan254-wq&show_icons=true&bg_color=050814&title_color=00f0ff&icon_color=ff2a85&text_color=e2e8f0&border_color=00f0ff&hide_border=false"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahuaryan254-wq&layout=compact&bg_color=050814&title_color=00f0ff&text_color=e2e8f0&border_color=ff2a85&hide_border=false"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sahuaryan254-wq&background=050814&border=9d4edd&stroke=1e293b&ring=00f0ff&fire=ff2a85&currStreakNum=00f0ff&sideNums=e2e8f0&currStreakLabel=ff2a85&sideLabels=94a3b8&dates=64748b"/>
+  <img src="https://streak-stats.demolab.com?user=sahuaryan254-wq&background=050814&border=00f0ff&stroke=1e293b&ring=00f0ff&fire=ff2a85&currStreakNum=00f0ff&sideNums=e2e8f0&currStreakLabel=ff2a85&sideLabels=94a3b8&dates=64748b"/>
 </p>
 
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahuaryan254-wq&bg_color=050814&color=00f0ff&line=ff2a85&point=00ff9f&area=true&area_color=9d4edd&border_color=00f0ff&hide_border=false"/>
+  <img src="https://ghchart.rshah.org/00f0ff/sahuaryan254-wq" width="100%" alt="Aryan Sahu Neon GitHub Contribution Chart"/>
 </p>
 
 <p align="center">
