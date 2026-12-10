@@ -1,0 +1,34 @@
+<svg width="840" height="90" viewBox="0 0 840 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="840" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0a1026"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <linearGradient id="footBorder" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff2a85"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <linearGradient id="footText" x1="150" y1="0" x2="690" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#e0f7ff"/>
+      <stop offset="100%" stop-color="#ff2a85"/>
+    </linearGradient>
+    <filter id="footGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="4" y="4" width="832" height="82" rx="14" fill="url(#footBg)" stroke="url(#footBorder)" stroke-width="1.8" filter="url(#footGlow)"/>
+  <text x="420" y="42" text-anchor="middle" fill="url(#footText)" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="1.6" filter="url(#footGlow)">
+    KEEP LEARNING  •  KEEP BUILDING  •  KEEP AUTOMATING
+  </text>
+  <text x="420" y="66" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2">
+    THANKS FOR VISITING MY GITHUB PROFILE  ★  ARYAN SAHU
+  </text>
+</svg>

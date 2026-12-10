@@ -1,0 +1,28 @@
+<svg width="840" height="22" viewBox="0 0 840 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineBase" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#9d4edd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#ff2a85" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="beamGlow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="10" width="840" height="2" rx="1" fill="url(#lineBase)"/>
+  <rect x="-160" y="9" width="160" height="4" rx="2" fill="url(#pulseBeam)" filter="url(#beamGlow)">
+    <animate attributeName="x" values="-160;840" dur="2.8s" repeatCount="indefinite"/>
+  </rect>
+  <polygon points="420,4 426,11 420,18 414,11" fill="#070b14" stroke="#00f0ff" stroke-width="1.5" filter="url(#beamGlow)"/>
+</svg>

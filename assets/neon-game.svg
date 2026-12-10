@@ -1,0 +1,254 @@
+<svg width="840" height="320" viewBox="0 0 840 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="arenaBg" x1="0" y1="0" x2="840" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#080e21"/>
+      <stop offset="100%" stop-color="#060814"/>
+    </linearGradient>
+    <linearGradient id="cabinetBorder" x1="0" y1="0" x2="840" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ff2a85"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#00ff9f"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="orbGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" fill-opacity="0.02"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Arcade Frame -->
+  <rect x="4" y="4" width="832" height="312" rx="16" fill="url(#arenaBg)"/>
+  <rect x="4" y="4" width="832" height="312" rx="16" stroke="url(#cabinetBorder)" stroke-width="2" filter="url(#neonGlow)"/>
+
+  <!-- Top Arcade HUD -->
+  <rect x="18" y="16" width="804" height="38" rx="10" fill="#0b1226" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="38" cy="35" r="5" fill="#00ff9f" filter="url(#neonGlow)">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="52" y="39" fill="#00f0ff" font-family="'Segoe UI', Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.2" filter="url(#neonGlow)">NEON SNAKE // AUTO-PLAY</text>
+
+  <!-- Auto-Pilot Badge -->
+  <rect x="348" y="23" width="144" height="24" rx="12" fill="#130e2b" stroke="#9d4edd" stroke-opacity="0.8" stroke-width="1"/>
+  <text x="420" y="39" text-anchor="middle" fill="#e9d5ff" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">AUTO-PILOT: ON</text>
+
+  <!-- Live Score Counter -->
+  <text x="724" y="39" text-anchor="end" fill="#94a3b8" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1">SCORE:</text>
+  <g font-family="'Segoe UI', Consolas, monospace" font-size="15" font-weight="800" fill="#ff2a85" filter="url(#neonGlow)">
+    <text x="772" y="40" text-anchor="middle">000
+      <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.0833;1" values="1;0;0" dur="10.8s" repeatCount="indefinite"/>
+    </text>
+    <text x="772" y="40" text-anchor="middle" opacity="0">100
+      <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.0833;0.3889;1" values="0;1;0;0" dur="10.8s" repeatCount="indefinite"/>
+    </text>
+    <text x="772" y="40" text-anchor="middle" opacity="0">200
+      <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.3889;0.6111;1" values="0;1;0;0" dur="10.8s" repeatCount="indefinite"/>
+    </text>
+    <text x="772" y="40" text-anchor="middle" opacity="0">300
+      <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.6111;0.8611;1" values="0;1;0;0" dur="10.8s" repeatCount="indefinite"/>
+    </text>
+    <text x="772" y="40" text-anchor="middle" opacity="0">400
+      <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.8611;0.9722;1" values="0;1;1;1" dur="10.8s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- 16x6 Cyber Grid -->
+  <g stroke="#132242" stroke-width="1">
+    <!-- Row 0 -->
+    <rect x="56" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="102" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="148" y="68" width="38" height="26" rx="6" fill="#0d1b38"/>
+    <rect x="194" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="240" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="286" y="68" width="38" height="26" rx="6" fill="#131636"/>
+    <rect x="332" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="378" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="424" y="68" width="38" height="26" rx="6" fill="#0d1b38"/>
+    <rect x="470" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="516" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="562" y="68" width="38" height="26" rx="6" fill="#131636"/>
+    <rect x="608" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="654" y="68" width="38" height="26" rx="6" fill="#0d1b38"/>
+    <rect x="700" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="746" y="68" width="38" height="26" rx="6" fill="#0b1329"/>
+
+    <!-- Row 1 -->
+    <rect x="56" y="102" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="102" y="102" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="148" y="102" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="194" y="102" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="240" y="102" width="38" height="26" rx="6" fill="#141738"/>
+    <rect x="286" y="102" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="332" y="102" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="378" y="102" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="424" y="102" width="38" height="26" rx="6" fill="#131636"/>
+    <rect x="470" y="102" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="516" y="102" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="562" y="102" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="608" y="102" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="654" y="102" width="38" height="26" rx="6" fill="#141738"/>
+    <rect x="700" y="102" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="746" y="102" width="38" height="26" rx="6" fill="#0b1329"/>
+
+    <!-- Row 2 -->
+    <rect x="56" y="136" width="38" height="26" rx="6" fill="#0d1b38"/>
+    <rect x="102" y="136" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="148" y="136" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="194" y="136" width="38" height="26" rx="6" fill="#131636"/>
+    <rect x="240" y="136" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="286" y="136" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="332" y="136" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="378" y="136" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="424" y="136" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="470" y="136" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="516" y="136" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="562" y="136" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="608" y="136" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="654" y="136" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="700" y="136" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="746" y="136" width="38" height="26" rx="6" fill="#0d1b38"/>
+
+    <!-- Row 3 -->
+    <rect x="56" y="170" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="102" y="170" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="148" y="170" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="194" y="170" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="240" y="170" width="38" height="26" rx="6" fill="#0d1b38"/>
+    <rect x="286" y="170" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="332" y="170" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="378" y="170" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="424" y="170" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="470" y="170" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="516" y="170" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="562" y="170" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="608" y="170" width="38" height="26" rx="6" fill="#131636"/>
+    <rect x="654" y="170" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="700" y="170" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="746" y="170" width="38" height="26" rx="6" fill="#0b1329"/>
+
+    <!-- Row 4 -->
+    <rect x="56" y="204" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="102" y="204" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="148" y="204" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="194" y="204" width="38" height="26" rx="6" fill="#141738"/>
+    <rect x="240" y="204" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="286" y="204" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="332" y="204" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="378" y="204" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="424" y="204" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="470" y="204" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="516" y="204" width="38" height="26" rx="6" fill="#141738"/>
+    <rect x="562" y="204" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="608" y="204" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="654" y="204" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="700" y="204" width="38" height="26" rx="6" fill="#0e1a36"/>
+    <rect x="746" y="204" width="38" height="26" rx="6" fill="#0b1329"/>
+
+    <!-- Row 5 -->
+    <rect x="56" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="102" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="148" y="238" width="38" height="26" rx="6" fill="#131636"/>
+    <rect x="194" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="240" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="286" y="238" width="38" height="26" rx="6" fill="#0d1b38"/>
+    <rect x="332" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="378" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="424" y="238" width="38" height="26" rx="6" fill="#131636"/>
+    <rect x="470" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="516" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="562" y="238" width="38" height="26" rx="6" fill="#0d1b38"/>
+    <rect x="608" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="654" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+    <rect x="700" y="238" width="38" height="26" rx="6" fill="#131636"/>
+    <rect x="746" y="238" width="38" height="26" rx="6" fill="#0b1329"/>
+  </g>
+
+  <!-- Glowing Neon Energy Orbs (eaten sequentially by the snake) -->
+  <!-- Orb 1 at (4,1) -> (259, 115) -->
+  <g filter="url(#orbGlow)">
+    <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.0833;0.9722;1" values="1;0;1;1" dur="10.8s" repeatCount="indefinite"/>
+    <circle cx="259" cy="115" r="8" fill="#ff2a85"/>
+    <circle cx="259" cy="115" r="3.5" fill="#fff0f6"/>
+  </g>
+
+  <!-- Orb 2 at (13,1) -> (673, 115) -->
+  <g filter="url(#orbGlow)">
+    <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.3889;0.9722;1" values="1;0;1;1" dur="10.8s" repeatCount="indefinite"/>
+    <circle cx="673" cy="115" r="8" fill="#ffd166"/>
+    <circle cx="673" cy="115" r="3.5" fill="#fffbeb"/>
+  </g>
+
+  <!-- Orb 3 at (10,4) -> (535, 217) -->
+  <g filter="url(#orbGlow)">
+    <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.6111;0.9722;1" values="1;0;1;1" dur="10.8s" repeatCount="indefinite"/>
+    <circle cx="535" cy="217" r="8" fill="#ff2a85"/>
+    <circle cx="535" cy="217" r="3.5" fill="#fff0f6"/>
+  </g>
+
+  <!-- Orb 4 at (3,4) -> (213, 217) -->
+  <g filter="url(#orbGlow)">
+    <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.8611;0.9722;1" values="1;0;1;1" dur="10.8s" repeatCount="indefinite"/>
+    <circle cx="213" cy="217" r="8" fill="#00ff9f"/>
+    <circle cx="213" cy="217" r="3.5" fill="#ecfdf5"/>
+  </g>
+
+  <!-- Auto-Play Neon Snake (Tail to Head) -->
+  <!-- Segment 5 (Tail) -->
+  <rect width="32" height="20" rx="6" fill="#5b21b6" fill-opacity="0.7" stroke="#9d4edd" stroke-width="1">
+    <animate attributeName="x" values="197;151;105;105;105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197" dur="10.8s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="207;207;207;173;139;105;105;105;105;105;105;139;139;139;139;139;105;105;105;105;105;139;173;207;207;207;207;207;173;173;173;173;173;207;207;207;207" dur="10.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Segment 4 -->
+  <rect width="32" height="20" rx="6" fill="#7c3aed" fill-opacity="0.85" stroke="#c084fc" stroke-width="1">
+    <animate attributeName="x" values="151;105;105;105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151" dur="10.8s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="207;207;173;139;105;105;105;105;105;105;139;139;139;139;139;105;105;105;105;105;139;173;207;207;207;207;207;173;173;173;173;173;207;207;207;207;207" dur="10.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Segment 3 -->
+  <rect width="32" height="20" rx="6" fill="#0891b2" stroke="#22d3ee" stroke-width="1">
+    <animate attributeName="x" values="105;105;105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151;105" dur="10.8s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="207;173;139;105;105;105;105;105;105;139;139;139;139;139;105;105;105;105;105;139;173;207;207;207;207;207;173;173;173;173;173;207;207;207;207;207;207" dur="10.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Segment 2 -->
+  <rect width="32" height="20" rx="6" fill="#06b6d4" stroke="#67e8f9" stroke-width="1.2">
+    <animate attributeName="x" values="105;105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151;105;105" dur="10.8s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="173;139;105;105;105;105;105;105;139;139;139;139;139;105;105;105;105;105;139;173;207;207;207;207;207;173;173;173;173;173;207;207;207;207;207;207;173" dur="10.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Segment 1 -->
+  <rect width="32" height="20" rx="6" fill="#00d4ff" stroke="#a5f3fc" stroke-width="1.2" filter="url(#neonGlow)">
+    <animate attributeName="x" values="105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151;105;105;105" dur="10.8s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="139;105;105;105;105;105;105;139;139;139;139;139;105;105;105;105;105;139;173;207;207;207;207;207;173;173;173;173;173;207;207;207;207;207;207;173;139" dur="10.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Snake Head -->
+  <rect width="32" height="20" rx="6" fill="url(#headGrad)" stroke="#ffffff" stroke-width="1.4" filter="url(#neonGlow)">
+    <animate attributeName="x" values="105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151;105;105;105;105" dur="10.8s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="105;105;105;105;105;105;139;139;139;139;139;105;105;105;105;105;139;173;207;207;207;207;207;173;173;173;173;173;207;207;207;207;207;207;173;139;105" dur="10.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Scanline overlay -->
+  <rect x="18" y="60" width="804" height="214" rx="8" fill="url(#scanlines)" pointer-events="none"/>
+
+  <!-- Bottom Arcade Footer Bar -->
+  <text x="56" y="294" fill="#64748b" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1">CONTROLS: [AI-PATHFINDER]  •  MODE: INFINITE LOOP</text>
+  <text x="784" y="294" text-anchor="end" fill="#00f0ff" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1">DEVOPS ARENA v2.0</text>
+</svg>
