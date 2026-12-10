@@ -1,81 +1,104 @@
-<svg width="840" height="150" viewBox="0 0 840 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="190" viewBox="0 0 840 190" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="840" y2="150" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#050814"/>
-      <stop offset="50%" stop-color="#090f24"/>
-      <stop offset="100%" stop-color="#060814"/>
+    <linearGradient id="bgObsidian" x1="0" y1="0" x2="840" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#03050d"/>
+      <stop offset="50%" stop-color="#070c1e"/>
+      <stop offset="100%" stop-color="#03050d"/>
     </linearGradient>
-    <linearGradient id="neonBorder" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+    <radialGradient id="cyanPool" cx="0.18" cy="0.5" r="0.48">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#00f0ff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkPool" cx="0.82" cy="0.5" r="0.48">
+      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#9d4edd" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neonStroke" x1="12" y1="12" x2="828" y2="178" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00f0ff"/>
       <stop offset="50%" stop-color="#9d4edd"/>
       <stop offset="100%" stop-color="#ff2a85"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="120" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="neonRunner" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#00f0ff"/>
-      <stop offset="55%" stop-color="#e0f7ff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
       <stop offset="100%" stop-color="#ff2a85"/>
     </linearGradient>
-    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="nameGrad" x1="180" y1="0" x2="660" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5cf6ff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ff66a8"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="220" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#ff2a85"/>
       <stop offset="100%" stop-color="#ff2a85" stop-opacity="0"/>
     </linearGradient>
-    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
+    <filter id="wideBloom" x="-25%" y="-40%" width="150%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+    </filter>
+    <filter id="tubeGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <filter id="textNeon" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b1"/>
+      <feGaussianBlur stdDeviation="1.8" result="b2"/>
       <feMerge>
-        <feMergeNode in="blur"/>
+        <feMergeNode in="b1"/>
+        <feMergeNode in="b2"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <pattern id="cyberGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00f0ff" stroke-opacity="0.06" stroke-width="1"/>
+    <pattern id="gridPattern" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00f0ff" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <!-- Dark background & subtle cyber grid -->
-  <rect x="4" y="4" width="832" height="142" rx="14" fill="url(#bgGrad)"/>
-  <rect x="4" y="4" width="832" height="142" rx="14" fill="url(#cyberGrid)"/>
+  <!-- Card Background & Ambient Neon Light Pools -->
+  <rect x="12" y="12" width="816" height="166" rx="18" fill="url(#bgObsidian)"/>
+  <rect x="12" y="12" width="816" height="166" rx="18" fill="url(#cyanPool)"/>
+  <rect x="12" y="12" width="816" height="166" rx="18" fill="url(#pinkPool)"/>
+  <rect x="12" y="12" width="816" height="166" rx="18" fill="url(#gridPattern)"/>
 
-  <!-- Outer neon glow border -->
-  <rect x="4" y="4" width="832" height="142" rx="14" stroke="url(#neonBorder)" stroke-width="2" filter="url(#glowSoft)"/>
+  <!-- 3-Layer Real Neon Tube Border -->
+  <!-- 1. Wide Ambient Bloom -->
+  <rect x="12" y="12" width="816" height="166" rx="18" stroke="url(#neonStroke)" stroke-width="8" stroke-opacity="0.32" filter="url(#wideBloom)"/>
+  <!-- 2. Saturated Neon Tube -->
+  <rect x="12" y="12" width="816" height="166" rx="18" stroke="url(#neonStroke)" stroke-width="2.6" filter="url(#tubeGlow)"/>
+  <!-- 3. Animated Racing Neon Light Segment around perimeter (perimeter ~ 1934) -->
+  <rect x="12" y="12" width="816" height="166" rx="18" stroke="#ffffff" stroke-width="2.2" stroke-opacity="0.9" stroke-dasharray="180 1754" stroke-linecap="round" filter="url(#tubeGlow)">
+    <animate attributeName="stroke-dashoffset" values="0;-1934" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
 
-  <!-- HUD corner brackets -->
-  <path d="M 18 32 L 18 16 L 38 16" stroke="#00f0ff" stroke-width="2.5" stroke-linecap="round" filter="url(#glowSoft)"/>
-  <path d="M 802 16 L 822 16 L 822 32" stroke="#ff2a85" stroke-width="2.5" stroke-linecap="round" filter="url(#glowSoft)"/>
-  <path d="M 18 118 L 18 134 L 38 134" stroke="#ff2a85" stroke-width="2.5" stroke-linecap="round" filter="url(#glowSoft)"/>
-  <path d="M 802 134 L 822 134 L 822 118" stroke="#00f0ff" stroke-width="2.5" stroke-linecap="round" filter="url(#glowSoft)"/>
-
-  <!-- Top HUD status pill -->
-  <rect x="330" y="16" width="180" height="20" rx="10" fill="#0b132b" stroke="#00f0ff" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="346" cy="26" r="4" fill="#00ff9f" filter="url(#glowSoft)">
-    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  <!-- Top Glowing Status Pill -->
+  <rect x="305" y="26" width="230" height="24" rx="12" fill="#060d20" stroke="#00f0ff" stroke-opacity="0.7" stroke-width="1.2" filter="url(#tubeGlow)"/>
+  <circle cx="323" cy="38" r="4.5" fill="#00ff9f" filter="url(#tubeGlow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="358" y="30" fill="#a5f3fc" font-family="'Segoe UI', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">SYSTEM // ONLINE</text>
+  <text x="428" y="42" text-anchor="middle" fill="#b8f8ff" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">DEVOPS  •  CLOUD  •  ONLINE</text>
 
-  <!-- Main Neon Name -->
-  <text x="420" y="74" text-anchor="middle" fill="url(#titleGrad)" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="2" filter="url(#glowCyan)">
-    HEY, I'M ARYAN SAHU
+  <!-- Main Neon Name with Hot Core -->
+  <text x="420" y="92" text-anchor="middle" fill="url(#nameGrad)" font-family="'Segoe UI', Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="3" filter="url(#textNeon)">
+    ARYAN SAHU
   </text>
 
-  <!-- Subtitle -->
-  <text x="420" y="102" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1">
+  <!-- Glowing Neon Light Bar Under Name -->
+  <rect x="210" y="104" width="420" height="3" rx="1.5" fill="url(#barGrad)" filter="url(#tubeGlow)">
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Role & Tagline -->
+  <text x="420" y="130" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', Consolas, monospace" font-size="14.5" font-weight="600" letter-spacing="1">
     Aspiring DevOps Engineer  |  Cloud &amp; Automation Enthusiast
   </text>
-
-  <!-- Bottom tagline -->
-  <text x="420" y="126" text-anchor="middle" fill="#00f0ff" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="3" filter="url(#glowSoft)">
+  <text x="420" y="156" text-anchor="middle" fill="#00f0ff" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="800" letter-spacing="3.2" filter="url(#tubeGlow)">
     AUTOMATE  •  DEPLOY  •  MONITOR  •  SCALE
   </text>
-
-  <!-- Animated neon scanner beam along bottom border -->
-  <rect x="-180" y="143" width="180" height="3" rx="1.5" fill="url(#scanGrad)" filter="url(#glowCyan)">
-    <animate attributeName="x" values="-180;840" dur="3.4s" repeatCount="indefinite"/>
-  </rect>
 </svg>
