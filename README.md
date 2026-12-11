@@ -107,9 +107,8 @@
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/sahuaryan254-wq">
-    <img src="https://img.shields.io/badge/GitHub-00f0ff?style=for-the-badge&logo=github&logoColor=00f0ff&labelColor=050814" alt="GitHub Profile"/>
-  </a>
+  <a href="https://github.com/sahuaryan254-wq"><img src="https://img.shields.io/badge/GitHub-00f0ff?style=for-the-badge&logo=github&logoColor=00f0ff&labelColor=050814" alt="GitHub Profile"/></a>
+  <a href="https://www.linkedin.com/in/aryan-sahu-109285358"><img src="https://img.shields.io/badge/LinkedIn-ff2a85?style=for-the-badge&logo=linkedin&logoColor=ff2a85&labelColor=050814" alt="LinkedIn Profile"/></a>
 </p>
 
 <p align="center">
