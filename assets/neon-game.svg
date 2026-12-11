@@ -1,18 +1,10 @@
 <svg width="840" height="340" viewBox="0 0 840 340" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="arenaBg" x1="12" y1="12" x2="828" y2="328" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#03050d"/>
-      <stop offset="50%" stop-color="#070d1f"/>
-      <stop offset="100%" stop-color="#03050d"/>
+      <stop offset="0%" stop-color="#040712"/>
+      <stop offset="50%" stop-color="#080e20"/>
+      <stop offset="100%" stop-color="#040712"/>
     </linearGradient>
-    <radialGradient id="gameCyan" cx="0.2" cy="0.4" r="0.5">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="gamePink" cx="0.8" cy="0.65" r="0.5">
-      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0"/>
-    </radialGradient>
     <linearGradient id="cabinetBorder" x1="12" y1="12" x2="828" y2="328" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00f0ff"/>
       <stop offset="50%" stop-color="#9d4edd"/>
@@ -22,54 +14,44 @@
       <stop offset="0%" stop-color="#5cf6ff"/>
       <stop offset="100%" stop-color="#00ff9f"/>
     </linearGradient>
-    <filter id="cabinetBloom" x="-25%" y="-35%" width="150%" height="170%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
+    <filter id="cabinetBloom" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
     </filter>
     <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <filter id="orbGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#ffffff" fill-opacity="0.025"/>
-    </pattern>
   </defs>
 
-  <!-- Outer Arcade Frame + Ambient Light Pools -->
+  <!-- Clean Dark Arcade Frame -->
   <rect x="12" y="12" width="816" height="316" rx="18" fill="url(#arenaBg)"/>
-  <rect x="12" y="12" width="816" height="316" rx="18" fill="url(#gameCyan)"/>
-  <rect x="12" y="12" width="816" height="316" rx="18" fill="url(#gamePink)"/>
+  <rect x="12" y="12" width="816" height="316" rx="18" stroke="url(#cabinetBorder)" stroke-width="6" stroke-opacity="0.22" filter="url(#cabinetBloom)"/>
+  <rect x="12" y="12" width="816" height="316" rx="18" stroke="url(#cabinetBorder)" stroke-width="2"/>
 
-  <!-- 3-Layer Neon Cabinet Border -->
-  <rect x="12" y="12" width="816" height="316" rx="18" stroke="url(#cabinetBorder)" stroke-width="8" stroke-opacity="0.3" filter="url(#cabinetBloom)"/>
-  <rect x="12" y="12" width="816" height="316" rx="18" stroke="url(#cabinetBorder)" stroke-width="2.5" filter="url(#neonGlow)"/>
-  <rect x="12" y="12" width="816" height="316" rx="18" stroke="#ffffff" stroke-width="2" stroke-opacity="0.88" stroke-dasharray="160 2076" stroke-linecap="round" filter="url(#neonGlow)">
-    <animate attributeName="stroke-dashoffset" values="0;-2236" dur="4.8s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- Top Arcade HUD -->
-  <rect x="28" y="26" width="784" height="38" rx="10" fill="#091124" stroke="#00f0ff" stroke-opacity="0.3" stroke-width="1"/>
-  <circle cx="48" cy="45" r="5" fill="#00ff9f" filter="url(#neonGlow)">
-    <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/>
+  <!-- Top Arcade HUD (Crisp Unblurred Text) -->
+  <rect x="28" y="26" width="784" height="38" rx="10" fill="#091124" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="48" cy="45" r="4.5" fill="#00ff9f">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/>
   </circle>
-  <text x="62" y="49" fill="#5cf6ff" font-family="'Segoe UI', Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.2" filter="url(#neonGlow)">NEON SNAKE // AUTO-PLAY</text>
+  <text x="64" y="49" fill="#38bdf8" font-family="'Segoe UI', Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.2">NEON SNAKE // AUTO-PLAY</text>
 
   <!-- Auto-Pilot Badge -->
-  <rect x="348" y="33" width="144" height="24" rx="12" fill="#130e2b" stroke="#c084fc" stroke-opacity="0.85" stroke-width="1.2" filter="url(#neonGlow)"/>
+  <rect x="348" y="33" width="144" height="24" rx="12" fill="#130e2b" stroke="#9d4edd" stroke-opacity="0.8" stroke-width="1.2"/>
   <text x="420" y="49" text-anchor="middle" fill="#f3e8ff" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">AUTO-PILOT: ON</text>
 
-  <!-- Live Score Counter -->
-  <text x="724" y="49" text-anchor="end" fill="#94a3b8" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1">SCORE:</text>
-  <g font-family="'Segoe UI', Consolas, monospace" font-size="15" font-weight="800" fill="#ff4d9e" filter="url(#neonGlow)">
+  <!-- Crisp Live Score Counter -->
+  <text x="724" y="49" text-anchor="end" fill="#cbd5e1" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1">SCORE:</text>
+  <g font-family="'Segoe UI', Consolas, monospace" font-size="15" font-weight="800" fill="#ff4d9e">
     <text x="772" y="50" text-anchor="middle">000
       <animate attributeName="opacity" calcMode="discrete" keyTimes="0;0.0833;1" values="1;0;0" dur="10.8s" repeatCount="indefinite"/>
     </text>
@@ -240,46 +222,32 @@
   </g>
 
   <!-- Auto-Play Neon Snake (Tail to Head) -->
-  <!-- Segment 5 (Tail) -->
   <rect width="32" height="20" rx="6" fill="#6d28d9" fill-opacity="0.78" stroke="#c084fc" stroke-width="1.2">
     <animate attributeName="x" values="197;151;105;105;105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197" dur="10.8s" repeatCount="indefinite"/>
     <animate attributeName="y" values="217;217;217;183;149;115;115;115;115;115;115;149;149;149;149;149;115;115;115;115;115;149;183;217;217;217;217;217;183;183;183;183;183;217;217;217;217" dur="10.8s" repeatCount="indefinite"/>
   </rect>
-
-  <!-- Segment 4 -->
   <rect width="32" height="20" rx="6" fill="#7c3aed" stroke="#d8b4fe" stroke-width="1.2">
     <animate attributeName="x" values="151;105;105;105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151" dur="10.8s" repeatCount="indefinite"/>
     <animate attributeName="y" values="217;217;183;149;115;115;115;115;115;115;149;149;149;149;149;115;115;115;115;115;149;183;217;217;217;217;217;183;183;183;183;183;217;217;217;217;217" dur="10.8s" repeatCount="indefinite"/>
   </rect>
-
-  <!-- Segment 3 -->
   <rect width="32" height="20" rx="6" fill="#0891b2" stroke="#22d3ee" stroke-width="1.3">
     <animate attributeName="x" values="105;105;105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151;105" dur="10.8s" repeatCount="indefinite"/>
     <animate attributeName="y" values="217;183;149;115;115;115;115;115;115;149;149;149;149;149;115;115;115;115;115;149;183;217;217;217;217;217;183;183;183;183;183;217;217;217;217;217;217" dur="10.8s" repeatCount="indefinite"/>
   </rect>
-
-  <!-- Segment 2 -->
   <rect width="32" height="20" rx="6" fill="#06b6d4" stroke="#67e8f9" stroke-width="1.4" filter="url(#neonGlow)">
     <animate attributeName="x" values="105;105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151;105;105" dur="10.8s" repeatCount="indefinite"/>
     <animate attributeName="y" values="183;149;115;115;115;115;115;115;149;149;149;149;149;115;115;115;115;115;149;183;217;217;217;217;217;183;183;183;183;183;217;217;217;217;217;217;183" dur="10.8s" repeatCount="indefinite"/>
   </rect>
-
-  <!-- Segment 1 -->
   <rect width="32" height="20" rx="6" fill="#00e1ff" stroke="#ffffff" stroke-width="1.4" filter="url(#neonGlow)">
     <animate attributeName="x" values="105;105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151;105;105;105" dur="10.8s" repeatCount="indefinite"/>
     <animate attributeName="y" values="149;115;115;115;115;115;115;149;149;149;149;149;115;115;115;115;115;149;183;217;217;217;217;217;183;183;183;183;183;217;217;217;217;217;217;183;149" dur="10.8s" repeatCount="indefinite"/>
   </rect>
-
-  <!-- Snake Head -->
   <rect width="32" height="20" rx="6" fill="url(#headGrad)" stroke="#ffffff" stroke-width="1.8" filter="url(#neonGlow)">
     <animate attributeName="x" values="105;151;197;243;289;335;335;381;427;473;519;519;565;611;657;703;703;703;703;657;611;565;519;519;473;427;381;335;335;289;243;197;151;105;105;105;105" dur="10.8s" repeatCount="indefinite"/>
     <animate attributeName="y" values="115;115;115;115;115;115;149;149;149;149;149;115;115;115;115;115;149;183;217;217;217;217;217;183;183;183;183;183;217;217;217;217;217;217;183;149;115" dur="10.8s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Scanline overlay -->
-  <rect x="28" y="70" width="784" height="214" rx="8" fill="url(#scanlines)" pointer-events="none"/>
-
-  <!-- Bottom Arcade Footer Bar -->
-  <text x="56" y="305" fill="#94a3b8" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1">CONTROLS: [AI-PATHFINDER]  •  MODE: INFINITE LOOP</text>
-  <text x="784" y="305" text-anchor="end" fill="#5cf6ff" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1" filter="url(#neonGlow)">DEVOPS ARENA v2.1</text>
+  <!-- Crisp Unblurred Bottom Arcade Footer Bar -->
+  <text x="56" y="304" fill="#cbd5e1" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">CONTROLS: [AI-PATHFINDER]  •  MODE: INFINITE LOOP</text>
+  <text x="784" y="304" text-anchor="end" fill="#38bdf8" font-family="'Segoe UI', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">DEVOPS ARENA v2.1</text>
 </svg>

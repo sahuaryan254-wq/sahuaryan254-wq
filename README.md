@@ -27,9 +27,7 @@
   <img src="assets/neon-about.svg" width="100%" alt="Aryan Sahu DevOps Terminal Profile"/>
 </p>
 
-<p align="center">
-  <img src="assets/neon-divider.svg" width="100%" alt="Neon Divider"/>
-</p>
+---
 
 ## 🛠️ Tech Stack
 
@@ -64,9 +62,7 @@
   <a href="skills/observability.md"><img src="https://img.shields.io/badge/Observability-Prometheus_%26_Grafana-ff2a85?style=for-the-badge&labelColor=050814" alt="Observability"/></a>
 </p>
 
-<p align="center">
-  <img src="assets/neon-divider.svg" width="100%" alt="Neon Divider"/>
-</p>
+---
 
 ## 🚀 Featured Projects
 
@@ -86,9 +82,7 @@
   <img src="assets/neon-game.svg" width="100%" alt="Auto-Play Neon Snake Game"/>
 </p>
 
-<p align="center">
-  <img src="assets/neon-divider.svg" width="100%" alt="Neon Divider"/>
-</p>
+---
 
 ## 📊 GitHub Statistics
 

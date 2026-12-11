@@ -1,43 +1,28 @@
-<svg width="840" height="110" viewBox="0 0 840 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="106" viewBox="0 0 840 106" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="footBg" x1="12" y1="12" x2="828" y2="98" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#03050d"/>
-      <stop offset="50%" stop-color="#090f24"/>
-      <stop offset="100%" stop-color="#03050d"/>
+    <linearGradient id="footBg" x1="12" y1="12" x2="828" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040712"/>
+      <stop offset="50%" stop-color="#080e20"/>
+      <stop offset="100%" stop-color="#040712"/>
     </linearGradient>
-    <linearGradient id="footBorder" x1="12" y1="12" x2="828" y2="98" gradientUnits="userSpaceOnUse">
+    <linearGradient id="footBorder" x1="12" y1="12" x2="828" y2="94" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ff2a85"/>
       <stop offset="50%" stop-color="#9d4edd"/>
       <stop offset="100%" stop-color="#00f0ff"/>
     </linearGradient>
-    <linearGradient id="footText" x1="150" y1="0" x2="690" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5cf6ff"/>
-      <stop offset="50%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#ff66a8"/>
-    </linearGradient>
-    <filter id="footBloom" x="-25%" y="-60%" width="150%" height="220%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-    </filter>
-    <filter id="footGlow" x="-20%" y="-40%" width="140%" height="180%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="footBloom" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
     </filter>
   </defs>
 
-  <rect x="12" y="12" width="816" height="86" rx="16" fill="url(#footBg)"/>
-  <rect x="12" y="12" width="816" height="86" rx="16" stroke="url(#footBorder)" stroke-width="7" stroke-opacity="0.28" filter="url(#footBloom)"/>
-  <rect x="12" y="12" width="816" height="86" rx="16" stroke="url(#footBorder)" stroke-width="2.2" filter="url(#footGlow)"/>
-  <rect x="12" y="12" width="816" height="86" rx="16" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.85" stroke-dasharray="120 1650" stroke-linecap="round" filter="url(#footGlow)">
-    <animate attributeName="stroke-dashoffset" values="0;-1770" dur="4.6s" repeatCount="indefinite"/>
-  </rect>
+  <rect x="12" y="12" width="816" height="82" rx="16" fill="url(#footBg)"/>
+  <rect x="12" y="12" width="816" height="82" rx="16" stroke="url(#footBorder)" stroke-width="6" stroke-opacity="0.22" filter="url(#footBloom)"/>
+  <rect x="12" y="12" width="816" height="82" rx="16" stroke="url(#footBorder)" stroke-width="2"/>
 
-  <text x="420" y="50" text-anchor="middle" fill="url(#footText)" font-family="'Segoe UI', Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="1.8" filter="url(#footGlow)">
+  <text x="420" y="48" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="1.8">
     KEEP LEARNING  •  KEEP BUILDING  •  KEEP AUTOMATING
   </text>
-  <text x="420" y="75" text-anchor="middle" fill="#a5f3fc" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.3">
+  <text x="420" y="73" text-anchor="middle" fill="#38bdf8" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2">
     THANKS FOR VISITING MY GITHUB PROFILE  ★  ARYAN SAHU
   </text>
 </svg>
