@@ -1,0 +1,72 @@
+<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0918"/>
+      <stop offset="50%" stop-color="#1d113a"/>
+      <stop offset="100%" stop-color="#110c24"/>
+    </linearGradient>
+    <radialGradient id="violetGlow" cx="0.22" cy="0.5" r="0.45">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="0.82" cy="0.3" r="0.38">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameText" x1="232" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7b983"/>
+      <stop offset="55%" stop-color="#dba0c9"/>
+      <stop offset="100%" stop-color="#a58bf9"/>
+    </linearGradient>
+    <linearGradient id="monoGrad" x1="60" y1="70" x2="176" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+    <pattern id="subtleGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Main Card Background -->
+  <rect x="0" y="0" width="900" height="260" rx="18" fill="url(#heroBg)"/>
+  <rect x="0" y="0" width="900" height="260" rx="18" fill="url(#violetGlow)"/>
+  <rect x="0" y="0" width="900" height="260" rx="18" fill="url(#amberGlow)"/>
+  <rect x="0" y="0" width="900" height="260" rx="18" fill="url(#subtleGrid)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="258.5" rx="17.5" stroke="#a78bfa" stroke-opacity="0.22" stroke-width="1.2"/>
+
+  <!-- Left Rounded Emblem Box -->
+  <rect x="38" y="42" width="164" height="176" rx="28" fill="#06050e" stroke="#7c3aed" stroke-opacity="0.6" stroke-width="2"/>
+  <!-- Orbit Arc & Minimal Rocket Accent -->
+  <path d="M 64 110 Q 108 58 158 76" stroke="#7c3aed" stroke-opacity="0.45" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 164 66 L 172 82 L 164 78 L 156 82 Z" fill="#a78bfa" transform="rotate(32 164 74)"/>
+  <!-- Monogram -->
+  <text x="120" y="148" text-anchor="middle" fill="url(#monoGrad)" font-family="'Segoe UI', Arial, sans-serif" font-size="60" font-weight="900" font-style="italic" letter-spacing="-2">AS</text>
+  <!-- Bottom Pill inside Emblem -->
+  <rect x="64" y="172" width="112" height="22" rx="4" fill="#7c3aed"/>
+  <text x="120" y="187" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="800" letter-spacing="1">DEVOPS • CLOUD</text>
+
+  <!-- Right Side Hero Title & Subtitle -->
+  <text x="232" y="92" fill="url(#nameText)" font-family="'Segoe UI', Arial, sans-serif" font-size="44" font-weight="900" letter-spacing="-0.5">Aryan Sahu</text>
+  <text x="232" y="126" fill="#cbd5e1" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0.3">DevOps · Cloud · Kubernetes · CI/CD Automation</text>
+
+  <!-- 4 Clean Glass Stat/Focus Pills -->
+  <!-- Pill 1 -->
+  <rect x="232" y="150" width="147" height="66" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="1.2"/>
+  <text x="305.5" y="179" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800">AWS &amp; Linux</text>
+  <text x="305.5" y="199" text-anchor="middle" fill="#a1a1aa" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">CLOUD &amp; SERVERS</text>
+
+  <!-- Pill 2 -->
+  <rect x="393" y="150" width="147" height="66" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="1.2"/>
+  <text x="466.5" y="179" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800">Kubernetes</text>
+  <text x="466.5" y="199" text-anchor="middle" fill="#a1a1aa" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">ARGO CD · GITOPS</text>
+
+  <!-- Pill 3 -->
+  <rect x="554" y="150" width="147" height="66" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="1.2"/>
+  <text x="627.5" y="179" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800">CI / CD</text>
+  <text x="627.5" y="199" text-anchor="middle" fill="#a1a1aa" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">DOCKER · JENKINS</text>
+
+  <!-- Pill 4 -->
+  <rect x="715" y="150" width="147" height="66" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="1.2"/>
+  <text x="788.5" y="179" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800">3+ Live</text>
+  <text x="788.5" y="199" text-anchor="middle" fill="#a1a1aa" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">DEVOPS PROJECTS</text>
+</svg>
