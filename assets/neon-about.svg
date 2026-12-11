@@ -1,68 +1,45 @@
 <svg width="840" height="260" viewBox="0 0 840 260" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="termBg" x1="12" y1="12" x2="828" y2="248" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#03050d"/>
-      <stop offset="50%" stop-color="#070d1f"/>
-      <stop offset="100%" stop-color="#03050d"/>
+      <stop offset="0%" stop-color="#040712"/>
+      <stop offset="100%" stop-color="#080e20"/>
     </linearGradient>
-    <radialGradient id="termCyan" cx="0.15" cy="0.3" r="0.5">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="termPink" cx="0.88" cy="0.8" r="0.5">
-      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0"/>
-    </radialGradient>
     <linearGradient id="termBorder" x1="12" y1="12" x2="828" y2="248" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#00f0ff"/>
       <stop offset="50%" stop-color="#9d4edd"/>
       <stop offset="100%" stop-color="#ff2a85"/>
     </linearGradient>
-    <filter id="termBloom" x="-25%" y="-35%" width="150%" height="170%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-    </filter>
-    <filter id="termTube" x="-20%" y="-30%" width="140%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="termBloom" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
     </filter>
   </defs>
 
-  <!-- Terminal Window + Ambient Pools -->
+  <!-- Clean Dark Terminal Window -->
   <rect x="12" y="12" width="816" height="236" rx="16" fill="url(#termBg)"/>
-  <rect x="12" y="12" width="816" height="236" rx="16" fill="url(#termCyan)"/>
-  <rect x="12" y="12" width="816" height="236" rx="16" fill="url(#termPink)"/>
-
-  <!-- 3-Layer Neon Border -->
-  <rect x="12" y="12" width="816" height="236" rx="16" stroke="url(#termBorder)" stroke-width="7" stroke-opacity="0.28" filter="url(#termBloom)"/>
-  <rect x="12" y="12" width="816" height="236" rx="16" stroke="url(#termBorder)" stroke-width="2.4" filter="url(#termTube)"/>
-  <rect x="12" y="12" width="816" height="236" rx="16" stroke="#ffffff" stroke-width="1.8" stroke-opacity="0.85" stroke-dasharray="140 1938" stroke-linecap="round" filter="url(#termTube)">
-    <animate attributeName="stroke-dashoffset" values="0;-2078" dur="5.5s" repeatCount="indefinite"/>
-  </rect>
+  <rect x="12" y="12" width="816" height="236" rx="16" stroke="url(#termBorder)" stroke-width="6" stroke-opacity="0.22" filter="url(#termBloom)"/>
+  <rect x="12" y="12" width="816" height="236" rx="16" stroke="url(#termBorder)" stroke-width="2"/>
 
   <!-- Title Bar -->
   <path d="M 13 28 Q 13 13 28 13 L 812 13 Q 827 13 827 28 L 827 48 L 13 48 Z" fill="#091124"/>
-  <line x1="13" y1="48" x2="827" y2="48" stroke="#00f0ff" stroke-opacity="0.25" stroke-width="1"/>
-  <circle cx="36" cy="30" r="5.5" fill="#ff2a85" filter="url(#termTube)"/>
-  <circle cx="56" cy="30" r="5.5" fill="#ffd166" filter="url(#termTube)"/>
-  <circle cx="76" cy="30" r="5.5" fill="#00ff9f" filter="url(#termTube)"/>
-  <text x="420" y="34" text-anchor="middle" fill="#a5f3fc" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">aryan@devops-cluster:~  —  about.yml</text>
+  <line x1="13" y1="48" x2="827" y2="48" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="36" cy="30" r="5" fill="#ff2a85"/>
+  <circle cx="54" cy="30" r="5" fill="#ffd166"/>
+  <circle cx="72" cy="30" r="5" fill="#00ff9f"/>
+  <text x="420" y="34" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1">aryan@devops-cluster:~  —  about.yml</text>
 
-  <!-- Terminal Content -->
-  <g font-family="Consolas, 'Courier New', monospace" font-size="13.5">
+  <!-- Crisp Unblurred Terminal Text -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="14">
     <text x="34" y="76">
-      <tspan fill="#00ff9f" font-weight="700">aryan@devops</tspan><tspan fill="#94a3b8">:</tspan><tspan fill="#00f0ff" font-weight="700">~</tspan><tspan fill="#94a3b8">$ </tspan><tspan fill="#ffffff" font-weight="600">cat about.yml</tspan>
+      <tspan fill="#34d399" font-weight="700">aryan@devops</tspan><tspan fill="#94a3b8">:</tspan><tspan fill="#38bdf8" font-weight="700">~</tspan><tspan fill="#94a3b8">$ </tspan><tspan fill="#ffffff" font-weight="700">cat about.yml</tspan>
     </text>
 
-    <text x="34" y="106"><tspan fill="#ff4d9e" font-weight="700">role:</tspan><tspan fill="#e2e8f0">       "Aspiring DevOps Engineer"</tspan></text>
-    <text x="34" y="132"><tspan fill="#00f0ff" font-weight="700">working_on:</tspan><tspan fill="#e2e8f0"> "DevOps &amp; Kubernetes Projects"</tspan></text>
-    <text x="34" y="158"><tspan fill="#c084fc" font-weight="700">learning:</tspan><tspan fill="#e2e8f0">   ["AWS", "Kubernetes", "Jenkins", "GitOps"]</tspan></text>
-    <text x="34" y="184"><tspan fill="#00ff9f" font-weight="700">hands_on:</tspan><tspan fill="#e2e8f0">   ["Docker", "Linux", "Git", "CI/CD &amp; Infra Automation"]</tspan></text>
-    <text x="34" y="210"><tspan fill="#ffd166" font-weight="700">goal:</tspan><tspan fill="#e2e8f0">       "Become a professional DevOps Engineer"</tspan></text>
-    <text x="34" y="234"><tspan fill="#00f0ff" font-weight="700">location:</tspan><tspan fill="#e2e8f0">   "India"</tspan></text>
-    <rect x="202" y="222" width="9" height="15" rx="1.5" fill="#00ff9f" filter="url(#termTube)">
+    <text x="34" y="106"><tspan fill="#f472b6" font-weight="700">role:</tspan><tspan fill="#f1f5f9">       "Aspiring DevOps Engineer"</tspan></text>
+    <text x="34" y="132"><tspan fill="#38bdf8" font-weight="700">working_on:</tspan><tspan fill="#f1f5f9"> "DevOps &amp; Kubernetes Projects"</tspan></text>
+    <text x="34" y="158"><tspan fill="#c084fc" font-weight="700">learning:</tspan><tspan fill="#f1f5f9">   ["AWS", "Kubernetes", "Jenkins", "GitOps"]</tspan></text>
+    <text x="34" y="184"><tspan fill="#34d399" font-weight="700">hands_on:</tspan><tspan fill="#f1f5f9">   ["Docker", "Linux", "Git", "CI/CD &amp; Infra Automation"]</tspan></text>
+    <text x="34" y="210"><tspan fill="#fbbf24" font-weight="700">goal:</tspan><tspan fill="#f1f5f9">       "Become a professional DevOps Engineer"</tspan></text>
+    <text x="34" y="234"><tspan fill="#38bdf8" font-weight="700">location:</tspan><tspan fill="#f1f5f9">   "India"</tspan></text>
+    <rect x="228" y="222" width="9" height="15" rx="1.5" fill="#34d399">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect>
   </g>
